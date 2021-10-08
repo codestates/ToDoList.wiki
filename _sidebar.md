@@ -7,7 +7,7 @@
  <ul>
  <li>문서 링크 & 이미지 첨부</li>
  </ul>
- <li><a href='https://github.com/codestates/im31project04/wiki/DB-SHCEMA'>DB 스키마</a></li>
+ <li><a href='https://github.com/codestates/im31project04/wiki/DB-SCHEMA'>DB 스키마</a></li>
 <ul>
  <li>이미지 첨부</li>
  </ul>
