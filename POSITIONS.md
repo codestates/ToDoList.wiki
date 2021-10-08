@@ -2,7 +2,7 @@
 <summary>
 김명현
 </summary>
-* FULL STACK
+-FULL STACK
 </details>
 
 <details>
