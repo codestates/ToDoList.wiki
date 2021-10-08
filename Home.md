@@ -1,6 +1,6 @@
 ## LOGO
 
-![sbs](https://user-images.githubusercontent.com/80403988/136531133-eee25af5-7db7-4dbf-9416-b37bce5eef24.png)
+![todolist](https://user-images.githubusercontent.com/80403988/136531547-2361d5f1-24bb-4028-a06a-e4ce012f7c2c.png)
 ## 프로젝트 소개
 
 계획했던 목표를 이루지 못해서 좌절했던 경험이 있나요?
