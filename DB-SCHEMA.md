@@ -1,1 +1,1 @@
-[clickt to see schema](https://dbdiagram.io/d/612ccc95825b5b0146eacdf6)
+[Schema]("https://user-images.githubusercontent.com/80403988/136534648-4b11612e-ae2e-472f-a8fd-2711eee4d248.png")
