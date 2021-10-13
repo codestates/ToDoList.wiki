@@ -6,6 +6,7 @@
  <li><a href='https://github.com/codestates/im31project04/wiki/FRAME'>와이어프레임</a></li>
  <li><a href='https://github.com/codestates/im31project04/wiki/DB-SCHEMA'>DB 스키마</a></li>
 <li><a href='https://github.com/codestates/im31project04/wiki/API'>API 문서</a></li>
+<li><a href='https://github.com/codestates/im31project04/wiki/FLOW-CHART'>Flow Chart</a></li>
 <li>기타 (UI Design, Flow Chart 등)</li>
 </ul>
 
