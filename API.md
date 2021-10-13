@@ -1,26 +1,24 @@
-![1](https://user-images.githubusercontent.com/85830779/136541065-4955bb15-5a62-45e0-94cc-a88f1a8ee543.jpg)
-![2](https://user-images.githubusercontent.com/85830779/136541025-bfc9ca14-9c2a-4080-82b5-20ea23668e37.jpg)
-![3](https://user-images.githubusercontent.com/85830779/136541029-9d66c9d8-85a7-4cf0-a43c-2213e922a4d2.jpg)
-![4](https://user-images.githubusercontent.com/85830779/136541087-1adbc41b-402b-4163-85b0-889a7d07ce83.jpg)
-![5](https://user-images.githubusercontent.com/85830779/136541127-e2fd1201-7e0e-4772-be18-032c9cfbea0c.jpg)
-![6](https://user-images.githubusercontent.com/85830779/136541137-ea86c04f-4029-4632-89f0-9f1bbd10d656.jpg)
-![7](https://user-images.githubusercontent.com/85830779/136541142-cdad0af3-9847-45b6-aad1-a60fe3610b9b.jpg)
-![8](https://user-images.githubusercontent.com/85830779/136541149-9753563d-8edd-4673-b3ba-0c7cd08a5948.jpg)
-![9](https://user-images.githubusercontent.com/85830779/136541152-fd1b8e96-62e6-4a95-b2ee-dcd8de025f0f.jpg)
-![10](https://user-images.githubusercontent.com/85830779/136541162-ce745e61-1788-4a55-a2a4-7faf1a5c0913.jpg)
-![11](https://user-images.githubusercontent.com/85830779/136541170-3fa90ba8-ded1-43ef-abc6-e4311d28b1bd.jpg)
-![12](https://user-images.githubusercontent.com/85830779/136541173-88e68545-6f6f-49aa-9a6c-319315ef9280.jpg)
-![13](https://user-images.githubusercontent.com/85830779/136541185-7d2facda-919c-4b8f-9c90-b21950127017.jpg)
-![14](https://user-images.githubusercontent.com/85830779/136541256-ecb1384a-9c44-4a96-b556-87ce1f19b0b5.jpg)
-![15](https://user-images.githubusercontent.com/85830779/136541273-68700594-cef7-4df1-ae73-e0e9a71d267d.jpg)
-![16](https://user-images.githubusercontent.com/85830779/136541278-e05ee24e-7c81-4ce7-8d20-07af5ac4d633.jpg)
-![17](https://user-images.githubusercontent.com/85830779/136541288-faa3e365-bfe3-40a7-8dcf-df45df11d9d0.jpg)
-![18](https://user-images.githubusercontent.com/85830779/136541293-274ebdad-2568-4bb1-b737-47281c5f4aec.jpg)
-![19](https://user-images.githubusercontent.com/85830779/136541299-3af5a0e8-0ed4-464f-8fe1-4817cdad688e.jpg)
-![20](https://user-images.githubusercontent.com/85830779/136541374-0766596e-f8db-44e2-8a04-bfdd2dcc4341.jpg)
-![21](https://user-images.githubusercontent.com/85830779/136541393-9a407d04-1ed4-475c-ab56-aebed51c1b25.jpg)
-![22](https://user-images.githubusercontent.com/85830779/136541405-94ed30f1-600f-4826-93b9-38ccb3343488.jpg)
-![23](https://user-images.githubusercontent.com/85830779/136541415-6629246f-90f2-4bc4-ac18-bfb4eee5f819.jpg)
-![24](https://user-images.githubusercontent.com/85830779/136541439-60cbc1ec-68a5-4dfc-983c-04eb69684567.jpg)
-![25](https://user-images.githubusercontent.com/85830779/136541447-782f6dc9-0ff4-4749-b9fb-2bbebbd09f60.jpg)
-![26](https://user-images.githubusercontent.com/85830779/136541459-1471d463-b0fc-437e-aaa8-44818cb1eaf2.jpg)
+# API Doc 문서 URL
+
+## https://app.gitbook.com/o/-MlTUHyQVADWy_EcM6Fc/s/-MlEVBK5koHWM8SjNME8/c/GOmovm2RJe37al2fcOLN/
+
+# API 구조 설명
+
+## 인증
+### /login : 사용자의 로그인을 처리하는 API
+### /register : 사용자의 회원가입을 처리하는 API
+### /logout : 사용자의 로그아웃을 처리하는 API
+
+## User
+### /user : Method에 따라 사용자의 전체 정보, 특정 사용자 정보를 처리하는 API
+
+## ToDo
+### /todo : Method에 따라 사용자의 ToDo(계획한 일) C.R.U.D를 처리하는 API
+
+## NotToDo
+### /nottodo : Method에 따라 사용자의 NotToDo(하지말아야 일) C.R.U.D를 처리하는 API
+
+## Theme
+### /theme : Method에 따라 사용자가 설정한 Theme C.R.U.D를 처리하는 API
+
+
